@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+logs.db
+vector_store/*
+!vector_store/.gitkeep
+*.gif
+.pytest_cache/
